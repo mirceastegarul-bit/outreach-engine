@@ -1,0 +1,56 @@
+[
+  {
+    "id": "lead-001",
+    "name": "Jordan Avery",
+    "company": "NovaBridge Logistics",
+    "role": "Head of Operations",
+    "industry": "logistics",
+    "pain_point": "manual shipment reconciliation eating up 15+ hours a week",
+    "hook": "you recently expanded to three new distribution hubs"
+  },
+  {
+    "id": "lead-002",
+    "name": "Priya Mehta",
+    "company": "Stackline Finance",
+    "role": "VP of Finance",
+    "industry": "fintech",
+    "pain_point": "month-end close taking 10 days instead of the industry benchmark of 3",
+    "hook": "your team just moved from a legacy ERP to a modern cloud platform"
+  },
+  {
+    "id": "lead-003",
+    "name": "Carlos Vega",
+    "company": "Vertis Health",
+    "role": "Director of Product",
+    "industry": "healthtech",
+    "pain_point": "coordinating feedback across clinical teams and engineering without losing context",
+    "hook": "Vertis Health won a regional digital health award last quarter"
+  },
+  {
+    "id": "lead-004",
+    "name": "Sophie Tanaka",
+    "company": "Cedarwood Retail Group",
+    "role": "Chief Marketing Officer",
+    "industry": "retail",
+    "pain_point": "personalising campaigns at scale without growing the team headcount",
+    "hook": "you mentioned on a podcast that 1-to-1 customer journeys are your 2026 priority"
+  },
+  {
+    "id": "lead-005",
+    "name": "Marcus Webb",
+    "company": "Ironclad Systems",
+    "role": "CTO",
+    "industry": "cybersecurity",
+    "pain_point": "alert fatigue causing analysts to miss genuinely critical signals",
+    "hook": "Ironclad Systems just closed a Series B and is scaling the SOC team fast"
+  },
+  {
+    "id": "lead-006",
+    "name": "Layla Okonkwo",
+    "company": "PulsePath Wellness",
+    "role": "Head of Customer Success",
+    "industry": "SaaS",
+    "pain_point": "churn risk hidden in support tickets going undetected until it is too late",
+    "hook": "your team grew by 40% last year and onboarding has become a bottleneck"
+  }
+]

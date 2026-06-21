@@ -1,0 +1,32 @@
+[
+  {
+    "id": "reply-001",
+    "lead_id": "lead-001",
+    "body": "Hi Alex, this sounds really interesting! I'd love to learn more. I have some availability Thursday afternoon or Friday morning — does either work for a quick call?"
+  },
+  {
+    "id": "reply-002",
+    "lead_id": "lead-002",
+    "body": "Thanks for reaching out, but we're not interested at this time. We've recently committed to a different vendor and this doesn't fit our roadmap."
+  },
+  {
+    "id": "reply-003",
+    "lead_id": "lead-003",
+    "body": "Hey Alex, I hear you on the pain point but honestly the budget just isn't there right now — it's a tough quarter. Can you send more information so I can revisit this in Q3?"
+  },
+  {
+    "id": "reply-004",
+    "lead_id": "lead-004",
+    "body": "Hi, I'm out of the office until 30 June on annual leave. I'll be back on 1 July and will review my emails then. For urgent matters please contact my colleague Sam Park at sam.park@cedarwoodretail.example.com."
+  },
+  {
+    "id": "reply-005",
+    "lead_id": "lead-005",
+    "body": "Thanks for the email. I'm not the right person for this — you should reach out to our VP of Engineering, Dana Cho. I'll CC her on this thread so you can connect directly."
+  },
+  {
+    "id": "reply-006",
+    "lead_id": "lead-006",
+    "body": "Please unsubscribe me from your list. I did not sign up for these emails and would prefer not to receive further outreach."
+  }
+]
